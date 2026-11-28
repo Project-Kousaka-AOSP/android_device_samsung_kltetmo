@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <add-resource type="string" name="kousaka_about_description" />
+    <string name="kousaka_about_description">Project Kousaka 1.0, Android 4.4.4, API level 19</string>
+</resources>
